@@ -5,4 +5,10 @@ public class Funcionario extends Pessoa{
         super(nome, cpf, telefone);
     }
     
+    @Override
+    public void exibirDados(){
+        System.out.println("Funcionario: " + getNome());
+        System.out.println("CPF: " + getCpf());
+        System.out.println("Telefone: " + getTelefone());
+    }
 }

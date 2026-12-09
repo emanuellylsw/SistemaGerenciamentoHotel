@@ -1,6 +1,21 @@
+import modelo.Funcionario;
+import modelo.Gerente;
+import modelo.Hospede;
+import modelo.Pessoa;
+import modelo.Recepcionista;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("HotelManager funcionando!");
+        Pessoa pessoa1 = new Hospede("João", "111", "99999-1111");
+        Pessoa pessoa2 = new Funcionario("Maria", "222", "99999-2222");
+        Pessoa pessoa3 = new Recepcionista("Ana", "333", "99999-3333");
+        Pessoa pessoa4 = new Gerente("Carlos", "444", "99999-4444");
+    
+        pessoa1.exibirDados();
+        pessoa2.exibirDados();
+        pessoa3.exibirDados();
+        pessoa4.exibirDados();
     }
+
+    
 }
