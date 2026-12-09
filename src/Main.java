@@ -2,6 +2,7 @@ import modelo.Funcionario;
 import modelo.Gerente;
 import modelo.Hospede;
 import modelo.Pessoa;
+import modelo.Quarto;
 import modelo.Recepcionista;
 
 public class Main {
@@ -15,6 +16,11 @@ public class Main {
         pessoa2.exibirDados();
         pessoa3.exibirDados();
         pessoa4.exibirDados();
+    
+        Quarto quarto = new Quarto(101, "Simples", 150.0);
+        quarto.exibirQuarto();
+    
+    
     }
 
     
