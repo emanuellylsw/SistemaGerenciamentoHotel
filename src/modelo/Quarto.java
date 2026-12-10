@@ -1,6 +1,6 @@
 package modelo;
 
-public class Quarto {
+public class Quarto implements Reservavel {
     private int numero;
     private String tipo;
     private double valorDiaria;
@@ -50,5 +50,16 @@ public class Quarto {
         System.out.println("Tipo: " + tipo);
         System.out.println("Valor da diária: " + valorDiaria);
         System.out.println("Disponível: " + (disponivel ? "Sim" : "Não"));
+    }
+
+    @Override
+    public void reservar(){
+        disponivel = false;
+        System.out.println("Quarto reservado com sucesso!");
+    }
+
+    public void liberar(){
+        disponivel = true;
+        System.out.println("Quarto liberado com sucesso!");
     }
 }

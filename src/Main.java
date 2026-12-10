@@ -47,5 +47,10 @@ public class Main {
         System.out.println("Valor pago: R$ " + pagamento.getValor());
         System.out.println("Está pago? " + pagamento.isPago());
     
+        quarto.reservar();
+        System.out.println("Disponível? " + quarto.isDisponivel());
+
+        quarto.liberar();
+        System.out.println("Disponível? " + quarto.isDisponivel());
     }
 }
