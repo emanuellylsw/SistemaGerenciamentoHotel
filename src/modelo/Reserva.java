@@ -10,6 +10,7 @@ public class Reserva {
     private LocalDate dataEntrada;
     private LocalDate dataSaida;
     private double valorTotal;
+    private DetalhesReserva detalhes;
 
     public Reserva(int codigo, Hospede hospede, Quarto quarto, LocalDate dataEntrada, LocalDate dataSaida){
         this.codigo = codigo;
@@ -18,6 +19,7 @@ public class Reserva {
         this.dataEntrada = dataEntrada;
         this.dataSaida = dataSaida;
         this.valorTotal = calcularValorTotal();
+        this.detalhes = new DetalhesReserva("Sem observações");
     }
 
     public double calcularValorTotal(){
@@ -76,6 +78,10 @@ public class Reserva {
         System.out.println("Data de saída: " + dataSaida);
         System.out.println("Valor total: " + valorTotal);
 
+    }
+
+    public void exibirDetalhes(){
+        System.out.println("Observação: " + detalhes.getObservacao());
     }
 
 }

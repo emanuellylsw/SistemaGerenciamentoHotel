@@ -43,6 +43,7 @@ public class Main {
         Reserva reserva = new Reserva (1, hospede, quarto, LocalDate.of(2026, 12, 10), LocalDate.of(2026,12,13));
 
         reserva.exibirReserva();
+        reserva.exibirDetalhes();
 
         Pagamento pagamento = new Pagamento(1, reserva, "Pix");
 
