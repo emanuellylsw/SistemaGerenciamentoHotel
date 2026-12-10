@@ -2,6 +2,7 @@ import java.time.LocalDate;
 import modelo.Funcionario;
 import modelo.Gerente;
 import modelo.Hospede;
+import modelo.Pagamento;
 import modelo.Pessoa;
 import modelo.Quarto;
 import modelo.QuartoDuplo;
@@ -38,6 +39,13 @@ public class Main {
         Reserva reserva = new Reserva (1, hospede, quarto, LocalDate.of(2026, 12, 10), LocalDate.of(2026,12,13));
 
         reserva.exibirReserva();
+
+        Pagamento pagamento = new Pagamento(1, reserva, "Pix");
+
+        pagamento.registrarPagamento();
+
+        System.out.println("Valor pago: R$ " + pagamento.getValor());
+        System.out.println("Está pago? " + pagamento.isPago());
     
     }
 }
