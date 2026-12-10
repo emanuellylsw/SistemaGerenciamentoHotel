@@ -55,4 +55,10 @@ public class Pagamento {
         pago = true;
         System.out.println("Pagamento registrado com sucesso!");
     }
+
+    public void registrarPagamento(String formaPagamento) {
+    this.formaPagamento = formaPagamento;
+    pago = true;
+    System.out.println("Pagamento realizado com sucesso!");
+}
 }
