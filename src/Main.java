@@ -2,6 +2,7 @@ import java.time.LocalDate;
 import modelo.Funcionario;
 import modelo.Gerente;
 import modelo.Hospede;
+import modelo.Hotel;
 import modelo.Pagamento;
 import modelo.Pessoa;
 import modelo.Quarto;
@@ -52,5 +53,10 @@ public class Main {
 
         quarto.liberar();
         System.out.println("Disponível? " + quarto.isDisponivel());
+    
+        Hotel hotel1 = Hotel.getInstancia();
+        Hotel hotel2 = Hotel.getInstancia();
+
+        System.out.println(hotel1 == hotel2);
     }
 }
