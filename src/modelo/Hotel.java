@@ -27,4 +27,32 @@ public class Hotel {
         reservas.add(reserva);
     }
 
+    public void listarHospedes(){
+        for (Hospede hospede : hospedes){
+            hospede.exibirDados();
+        }
+    }
+
+    public void listarQuartos(){
+        for (Quarto quarto : quartos){
+            quarto.exibirQuarto();
+        }
+    }
+
+    public void listarReservas(){
+        for (Reserva reserva : reservas){
+            reserva.exibirReserva();
+        }
+    }
+
+    public Hospede buscarHospede(String cpf){
+        for (Hospede hospede : hospedes){
+            if (hospede.getCpf().equals(cpf)){
+                return hospede;
+            }
+        }
+        
+        return null;
+    }
+
 }

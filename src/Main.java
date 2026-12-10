@@ -58,5 +58,30 @@ public class Main {
         Hotel hotel2 = Hotel.getInstancia();
 
         System.out.println(hotel1 == hotel2);
+
+        hotel1.adicionarHospede(hospede);
+        hotel1.adicionarQuarto(quarto);
+
+        hotel1.listarHospedes();
+        hotel1.listarQuartos();
+
+        Hospede encontrado = hotel1.buscarHospede("111");
+
+        if(encontrado != null){
+            System.out.println("Hóspede encontrado: ");
+            encontrado.exibirDados();
+        }else {
+            System.out.println("Hóspede não encontrado.");
+        }
+
+
+
+
+
+
+
+
+
+
     }
 }
