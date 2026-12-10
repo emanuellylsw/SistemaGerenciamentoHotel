@@ -3,7 +3,10 @@ import modelo.Gerente;
 import modelo.Hospede;
 import modelo.Pessoa;
 import modelo.Quarto;
+import modelo.QuartoDuplo;
+import modelo.QuartoSimples;
 import modelo.Recepcionista;
+import modelo.Suite;
 
 public class Main {
     public static void main(String[] args) {
@@ -19,9 +22,14 @@ public class Main {
     
         Quarto quarto = new Quarto(101, "Simples", 150.0);
         quarto.exibirQuarto();
-    
+        
+        QuartoSimples simples = new QuartoSimples(101);
+        QuartoDuplo duplo = new QuartoDuplo(102);
+        Suite suite = new Suite(103);
+
+        simples.exibirQuarto();
+        duplo.exibirQuarto();
+        suite.exibirQuarto();
     
     }
-
-    
 }
