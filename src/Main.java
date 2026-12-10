@@ -1,3 +1,4 @@
+import java.time.LocalDate;
 import modelo.Funcionario;
 import modelo.Gerente;
 import modelo.Hospede;
@@ -6,6 +7,7 @@ import modelo.Quarto;
 import modelo.QuartoDuplo;
 import modelo.QuartoSimples;
 import modelo.Recepcionista;
+import modelo.Reserva;
 import modelo.Suite;
 
 public class Main {
@@ -30,6 +32,12 @@ public class Main {
         simples.exibirQuarto();
         duplo.exibirQuarto();
         suite.exibirQuarto();
+
+        Hospede hospede = new Hospede("João", "111", "99999-1111");
+
+        Reserva reserva = new Reserva (1, hospede, quarto, LocalDate.of(2026, 12, 10), LocalDate.of(2026,12,13));
+
+        reserva.exibirReserva();
     
     }
 }
