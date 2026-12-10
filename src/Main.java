@@ -1,4 +1,7 @@
 import java.time.LocalDate;
+import modelo.CalculadoraDesconto;
+import modelo.DescontoDezPorCento;
+import modelo.DescontoVintePorCento;
 import modelo.Funcionario;
 import modelo.Gerente;
 import modelo.Hospede;
@@ -74,7 +77,15 @@ public class Main {
             System.out.println("Hóspede não encontrado.");
         }
 
+        CalculadoraDesconto calculadora = new CalculadoraDesconto();
+        
+        double valorOriginal = 500.00;
 
+        double valorComDez = calculadora.aplicarDesconto(valorOriginal, new DescontoDezPorCento());
+        double valorComVinte = calculadora.aplicarDesconto(valorOriginal, new DescontoVintePorCento());
+
+        System.out.println("Com 10% de desconto: R$ " + valorComDez);
+        System.out.println("Com 20% de desconto: R$ " + valorComVinte);
 
 
 
