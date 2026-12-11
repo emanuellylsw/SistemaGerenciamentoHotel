@@ -58,6 +58,7 @@ public class Quarto implements Reservavel {
         System.out.println("Quarto reservado com sucesso!");
     }
 
+    @Override
     public void liberar(){
         disponivel = true;
         System.out.println("Quarto liberado com sucesso!");
